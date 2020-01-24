@@ -1,5 +1,7 @@
 Welcome to the Arctic_codes wiki!
 
+To see the other CERES code documentation, look here 
+
 ## CERES SSF_1Deg Data Codes
 * gridCERESLib.py
   * Custom library code containing functions for analyzing CERES SSF_1Deg data.
