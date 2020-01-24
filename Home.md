@@ -7,7 +7,7 @@ To see the other CERES code documentation, look [here](https://github.com/sorens
   * Custom library code containing functions for analyzing CERES SSF_1Deg data.
   * Functions:
     * readgridCERES
-      * SYNTAX: readgridCERES(start_date,end_date,param,minlat=70.5,season='all')
+      * SYNTAX: `readgridCERES(start_date,end_date,param,minlat=70.5,season='all')`
         * start_date: beginning of the desired time window (example: 200101)
         * end_date:   ending of the desired time window (example: 201812)
         * param :     the desired parameter from the data file (examples, toa_alb_clr_mon,toa_sw_all_mon,etc.)
