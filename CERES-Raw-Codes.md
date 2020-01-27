@@ -29,12 +29,16 @@ Directory:
   * onclick_lwf
     * Discussion
   * readCERES_NewGridRaw
-    * SYNTAX: `readCERES_NewGridRaw(start_date,end_date,minlat=30.,dtype='all'):`
+    * SYNTAX: `CERES_dict = readCERES_NewGridRaw(start_date,end_date,minlat=30.,dtype='all')`
       * start_date: beginning of analysis window (ex: '200101')
       * end_date: ending of analysis window (ex: '201512')
       * minlat: lowest latitude to read data from. Data between minlat and 90 N are read into the dictionary.
       * dtype: data type. If 'all', all-sky SWF and LWF data are read in. If 'clear', clear-sky SWF and LWF data are read in.
     * Read the gridded CERES EBAF data. 
+  * writeCERES_NewGrid
+    * SYNTAX: `writeCERES_NewGrid(CERES_dict)`
+      * CERES_dict: the data dictionary returned from readCERES_NewGridRaw
+    * 
 _________________________________________________________________
 Return [Home](https://github.com/sorensonb/Arctic_codes/wiki)
 _________________________________________________________________
