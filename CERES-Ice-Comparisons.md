@@ -28,5 +28,5 @@ These codes are for comparing the CERES SSF_1Deg gridded data with the NSIDC sea
 * automate_Ice_download.py
 
 _________________________________________________________________
-Return [home](https://github.com/sorensonb/Arctic_codes/wiki)
+Return [Home](https://github.com/sorensonb/Arctic_codes/wiki)
 _________________________________________________________________
