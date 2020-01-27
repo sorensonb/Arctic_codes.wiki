@@ -4,6 +4,7 @@ Directory:
 * [Data Processing Codes](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#data-processing-codes)
 * [Scripts](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#scripts)
 * [Makefiles](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#makefiles)
+* [CERESLib](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#cereslibpy)
 ### Data Processing Codes
 * ceres_auto_processor.c
   * ceres_auto_processor reads in the raw SSF Terra CERES data files and calculates monthly 1x1 degree gridded averages of SWF and LWF. The executable requires a year and a month as arguments.
