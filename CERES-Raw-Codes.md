@@ -21,7 +21,19 @@ Directory:
   * Compiles ceres_auto_processor.c and ceres_auto_processor_daily.c
 * Make_ceres_all_aqua
   * Compiles ceres_auto_aqua_processor.c and ceres_auto_aqua_processor_daily.c
-
+### CERESLib.py
+* Functions
+  * onclick_swf
+    * Discussion
+  * onclick_lwf
+    * Discussion
+  * readCERES_NewGridRaw
+    * SYNTAX: `readCERES_NewGridRaw(start_date,end_date,minlat=30.,dtype='all'):`
+      * start_date: beginning of analysis window (ex: '200101')
+      * end_date: ending of analysis window (ex: '201512')
+      * minlat: lowest latitude to read data from. Data between minlat and 90 N are read into the dictionary.
+      * dtype: data type. If 'all', all-sky SWF and LWF data are read in. If 'clear', clear-sky SWF and LWF data are read in.
+    * Read the gridded CERES EBAF data. 
 _________________________________________________________________
 Return [Home](https://github.com/sorensonb/Arctic_codes/wiki)
 _________________________________________________________________
