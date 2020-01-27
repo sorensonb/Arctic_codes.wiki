@@ -1,4 +1,5 @@
 ## CERES SSF Data Codes
+These codes are for processing, analyzing, and plotting CERES raw SSF single-swath data.
 ### Data Processing Codes
 * ceres_auto_processor.c
   * ceres_auto_processor reads in the raw SSF Terra CERES data files and calculates monthly 1x1 degree gridded averages of SWF and LWF. The executable requires a year and a month as arguments.
