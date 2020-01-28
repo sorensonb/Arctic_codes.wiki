@@ -38,7 +38,9 @@ Directory:
   * writeCERES_NewGrid
     * SYNTAX: `writeCERES_NewGrid(CERES_dict)`
       * CERES_dict: the data dictionary returned from readCERES_NewGridRaw
-    * 
+  * readCERES
+    * SYNTAX:
+`readCERES(start_date,end_date,lowest_lat,dtype='terra',threshold=False,lat_fix=True,albedo=False,clr=False)`
 _________________________________________________________________
 Return [Home](https://github.com/sorensonb/Arctic_codes/wiki)
 _________________________________________________________________
