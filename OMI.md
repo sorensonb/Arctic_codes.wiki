@@ -1,23 +1,9 @@
 # OMI Codes
 These are all the codes used for processing and analyzing the OMI data.
-## OMI Processing Codes
-These codes are used for averaging the raw OMI files into gridded datasets.
-* run_Average_AerosolIndexCalculator
-  * Description
-* compile_Average_AerosolIndexCalculator.idl
-  * Description
-* start_Average_AerosolIndexCalculator.pro
-  * Description
-* Average_AerosolIndexCalculator.pro
-  * Description
-
-## OMI Raw Data Codes
-These codes are for processing, analyzing, and plotting CERES raw SSF single-swath data.
 Directory:
-* [OMI Data Processing Codes](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#omi-data-processing-codes)
-* [Scripts](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#scripts)
-* [Makefiles](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#makefiles)
-* [CERESLib](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#cereslibpy)
+* [OMI Data Processing Codes](https://github.com/sorensonb/Arctic_codes/wiki/OMI#omi-data-processing-codes)
+* [Scripts](https://github.com/sorensonb/Arctic_codes/wiki/OMI#omi-scripts)
+* [OMILib](https://github.com/sorensonb/Arctic_codes/wiki/OMI#OMILib.py)
 ### OMI Data Processing Codes
 These codes are used for averaging the raw OMI files into gridded datasets.
 * run_Average_AerosolIndexCalculator
