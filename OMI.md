@@ -11,7 +11,7 @@ These codes are used for averaging the raw OMI files into gridded datasets.
 * Average_AerosolIndexCalculator.pro
   * Description
 
-## CERES SSF Data Codes
+## OMI Raw Data Codes
 These codes are for processing, analyzing, and plotting CERES raw SSF single-swath data.
 Directory:
 * [OMI Data Processing Codes](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#omi-data-processing-codes)
@@ -19,14 +19,15 @@ Directory:
 * [Makefiles](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#makefiles)
 * [CERESLib](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#cereslibpy)
 ### OMI Data Processing Codes
-* ceres_auto_processor.c
-  * ceres_auto_processor reads in the raw SSF Terra CERES data files and calculates monthly 1x1 degree gridded averages of SWF and LWF. The executable requires a year and a month as arguments.
-  * Is compiled using Make_ceres_all_terra
-* ceres_auto_processor_daily.c
-  * Generates daily averages of the Terra CERES data.
-* ceres_auto_aqua_processor.c
-  * The same as ceres_auto_processor, but generates the gridded averages for the Aqua CERES data.
-  * Is compiled using Make_ceres_all_aqua
+These codes are used for averaging the raw OMI files into gridded datasets.
+* run_Average_AerosolIndexCalculator
+  * Description
+* compile_Average_AerosolIndexCalculator.idl
+  * Description
+* start_Average_AerosolIndexCalculator.pro
+  * Description
+* Average_AerosolIndexCalculator.pro
+  * Description
 ### OMI Scripts
 * plot_OMI.py
   * Description.
@@ -38,30 +39,25 @@ Directory:
   * Description
 * plot_OMI_assimilate.py
   * Description
-### Makefiles
-* Make_ceres_all_terra
-  * Compiles ceres_auto_processor.c and ceres_auto_processor_daily.c
-* Make_ceres_all_aqua
-  * Compiles ceres_auto_aqua_processor.c and ceres_auto_aqua_processor_daily.c
-### CERESLib.py
+### OMILib.py
 * Functions
-  * onclick_swf
-    * Discussion
-  * onclick_lwf
-    * Discussion
-  * readCERES_NewGridRaw
-    * SYNTAX: `CERES_dict = readCERES_NewGridRaw(start_date,end_date,minlat=30.,dtype='all')`
+  * readOMI
+    * SYNTAX: `OMI_dict = readOMI(inputfile,start_date,end_date,key=None)`
+      * inputfile: average file containing all the OMI averages (formerly on NPP)
       * start_date: beginning of analysis window (ex: '200101')
       * end_date: ending of analysis window (ex: '201512')
-      * minlat: lowest latitude to read data from. Data between minlat and 90 N are read into the dictionary.
-      * dtype: data type. If 'all', all-sky SWF and LWF data are read in. If 'clear', clear-sky SWF and LWF data are read in.
-    * Read the gridded CERES EBAF data. 
-  * writeCERES_NewGrid
-    * SYNTAX: `writeCERES_NewGrid(CERES_dict)`
-      * CERES_dict: the data dictionary returned from readCERES_NewGridRaw
-  * readCERES
+      * key: unknown
+    * Read the averaged, gridded, processed OMI data from an average file. These files used to be on NPP before "The Crash of 01/24/2020". Used to be called "omi_monthly_average_AI_xtrack_row023_newData.txt.gz"
+  * writeOMI_toNCDF
+    * SYNTAX: `writeOMI_toNCDF(OMI_dict,minlat=30)`
+      * OMI_dict: the data dictionary returned from readOMI
+    * Writes the contents of the OMI data dictionary to a netCDF file.
+  * plotOMI_MK
     * SYNTAX:
-`readCERES(start_date,end_date,lowest_lat,dtype='terra',threshold=False,lat_fix=True,albedo=False,clr=False)`
+`plotOMI_MK(OMI_dict,start_date,end_date,save=False,file_type='XR123',season='',minlat=30.)`
+    * Plot trend significance of the OMI data. Trends are calculated using the Mann-Kendall trend significance test. Trend significance p-values are plotted.
+  * plotOMI
+    * SYNTAX: `plotOMI(OMI_dict,start_date,end_date,save=False,trend_type='standard',file_type='XR123',season='',minlat=30.)`
 _________________________________________________________________
 Return [Home](https://github.com/sorensonb/Arctic_codes/wiki)
 _________________________________________________________________
