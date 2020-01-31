@@ -58,6 +58,12 @@ These codes are used for averaging the raw OMI files into gridded datasets.
     * Plot trend significance of the OMI data. Trends are calculated using the Mann-Kendall trend significance test. Trend significance p-values are plotted.
   * plotOMI
     * SYNTAX: `plotOMI(OMI_dict,start_date,end_date,save=False,trend_type='standard',file_type='XR123',season='',minlat=30.)`
+    * Plot trends in the OMI data.
+    * To use the Thiel-Sen method to find the trends, set argument trend_type to 'thiel-sen'
+    * Options for argument 'season' are 'spring','summer','autumn','winter'
+  * plotOMI_Climo
+    * SYNTAX: `plotOMI_Climo(OMI_dict,start_date,end_date,save=False,trend_type='standard',file_type='XR123',season='',minlat=30.)`
+    * Plot the climatological average of the contents of the OMI dictionary
 _________________________________________________________________
 Return [Home](https://github.com/sorensonb/Arctic_codes/wiki)
 _________________________________________________________________
