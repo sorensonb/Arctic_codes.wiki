@@ -32,7 +32,17 @@ These codes are used for averaging the raw OMI files into gridded datasets.
 * plot_OMI.py
   * Description.
 * plot_newOMI.py
-  * Description.
+  * SYNTAX: `./plot_OMI.py file_type start_date end_date [key] [trend/pval/climo] [ttype=<standard,thiel-sen>] [season=<season_option>] [save]`
+    * ftype 
+      * NXAR  = no xtrack all rows
+      * XAR   = xtrack all rows
+      * XR123 = xtrack rows 1-23
+    * key (optional) 
+      * formatted like LATxLON
+      * Example: 48x-97
+    * ttype : (optional) :  standard (default),thiel-sen
+    * season: (optional) :  spring,summer,autumn,winter
+  * Reads in the data file associated with 'ftype' using the readOMI function and then calls plotOMI using the data dictionary.
 * plot_single_OMI.py
   * Description
 * plot_OMI_output.py
