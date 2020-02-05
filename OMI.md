@@ -3,7 +3,7 @@ These are all the codes used for processing and analyzing the OMI data.
 Directory:
 * [OMI Data Processing Codes](https://github.com/sorensonb/Arctic_codes/wiki/OMI#omi-data-processing-codes)
 * [Scripts](https://github.com/sorensonb/Arctic_codes/wiki/OMI#omi-scripts)
-* [OMILib](https://github.com/sorensonb/Arctic_codes/wiki/OMI#OMILib.py)
+* [OMILib](https://github.com/sorensonb/Arctic_codes/wiki/OMI#omilibpy)
 ### OMI Data Processing Codes
 These codes are used for averaging the raw OMI files into gridded datasets.
 * run_Average_AerosolIndexCalculator
