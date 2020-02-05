@@ -41,6 +41,8 @@ Directory:
   * readCERES
     * SYNTAX:
 `readCERES(start_date,end_date,lowest_lat,dtype='terra',threshold=False,lat_fix=True,albedo=False,clr=False)`
+
+***UNFINISHED. NEED MORE DOCUMENTATION ON CERESLIB***
 _________________________________________________________________
 Return [to top](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#ceres-ssf-data-codes)
 
