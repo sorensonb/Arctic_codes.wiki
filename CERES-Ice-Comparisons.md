@@ -105,7 +105,7 @@ Directory:
 * compare_ceres_ice.py
   * SYNTAX: `./compare_ceres_ice.py season`
     * season: 'spring','summer','autumn','winter','all'
-  * Calculate trends in the CERES and NSIDC data and generate scatter plot comparison figures
+  * Calculate trends in the CERES and NSIDC data and generate scatter plot comparison figures. Functions from IceLib and gridCERESLib are imported and used in this script. To allow this script to access the other module files, two lines are added in the middle of the import statements to add the path to each module file to the Python path. When running this script, ensure that these two paths point to the locations of the IceLib.py and gridCERESLib.py files.
 
 _________________________________________________________________
 Return [to top](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons#ceresnsidc-comparisons)
