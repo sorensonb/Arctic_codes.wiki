@@ -20,12 +20,44 @@ These codes are for comparing the CERES SSF_1Deg gridded data with the NSIDC sea
   * A script that automates the functions in the gridCERESLib library. 
 
 ## NSIDC Ice Data Codes
+* IceLib.py
+  * Custom module file holding functions used to read and plot NSIDC ice concentration data.
+  * Functions
+    * plot_data
+      * SYNTAX: `plot_data(ice_dict,index)`
+        * ice_dict: The dictionary containing the ice concentration data that comes out of read_ice
+        * index: A time index used to plot a certain month of data in the dictionary
+       * Plots the ice concentration data for one month of data in the ice_data dictionary
+    * trend_calc
+      * SYNTAX: `trend,pcnt_change = trend_calc(ice_dict,x_ind,y_ind,thielsen=False)`
+        * trend: the trend at the current index
+        * pcnt_change: percent change with respect to the average ice concentration value over the time period at the grid point
+        * ice_dict: The dictionary containing the ice concentration data that comes out of read_ice
+        * x_ind: Value between 0 and 448
+        * y_ind: Value between 0 and 304
+        * thielsen: If 'True', the Thiel-Sen method is used to calculate the slope, and the slope is used to find the trend. If 'False', linear regression is used to find the slope.
+      * Calculate the ice concentration trend in the ice_dict dictionary at the x_ind and y_ind coordinates.
+      * NOTE: **These data are not the 1x1 degree gridded data output from grid_data**. These data are the raw concentrations, in the 25x25 km grid, that come out of the read_ice function
+      * The trend and the percent change are returned.
+    * read_ice
+      * SYNTAX: `ice_data = read_ice(season)`  
+        * season: 'spring','summer','autumn','winter','all'
+      * Read the monthly NSIDC sea ice concentration data from the raw binary files into a dictionary.
+      * The dictionary is formatted as such:
+        * ice_data['data']: A 3D array containing all ice concentration data for all months between January 2001 and December 2018. The dimensions of the array are time, x, and y. 
+        * ice_data['lat']: the latitudes of each raw ice concentration ob in the 'data' key.
+        * ice_data['lon']: the longitudes of each raw ice concentration
+
 * ice_trend.py
+  * NOTE: **The functions in ice_trend were moved to IceLib.py**
   * Calculate trends in the ice concentration data.
   * Capable of splitting into seasons (spring, summer, autumn, winter)
   * Also capable of using Thiel-Sen trends to calculate the trends over the time period.
 * read_ice_bin.py
+  * read_ice_bin.py is a script written to test how to read NSIDC ice concentration data and plot the data with pcolormesh.
 * automate_Ice_download.py
+  * A script that automatically downloads the NSIDC ice concentration data.
+
 
 _________________________________________________________________
 Return [Home](https://github.com/sorensonb/Arctic_codes/wiki)
