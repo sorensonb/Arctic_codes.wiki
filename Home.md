@@ -7,4 +7,8 @@ To see the other CERES code documentation, look here:
   * [Makefiles](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#makefiles)
   * [CERESLib](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#cereslibpy)  
 * [CERES Raw Codes](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes) 
+  * [Data Processing Codes](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#data-processing-codes)
+  * [Scripts](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#scripts)
+  * [Makefiles](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#makefiles)
+  * [CERESLib](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes#cereslibpy)
 * [OMI](https://github.com/sorensonb/Arctic_codes/wiki/OMI)
