@@ -14,4 +14,4 @@ To see the other CERES code documentation, look here:
 * [OMI](https://github.com/sorensonb/Arctic_codes/wiki/OMI)
   * [OMI Data Processing Codes](https://github.com/sorensonb/Arctic_codes/wiki/OMI#omi-data-processing-codes)
   * [Scripts](https://github.com/sorensonb/Arctic_codes/wiki/OMI#omi-scripts)
-  * [OMILib](https://github.com/sorensonb/Arctic_codes/wiki/OMI#OMILib.py)
+  * [OMILib](https://github.com/sorensonb/Arctic_codes/wiki/OMI#omilibpy)
