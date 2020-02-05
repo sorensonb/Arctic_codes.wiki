@@ -3,8 +3,8 @@ These codes are for comparing the CERES SSF_1Deg gridded data with the NSIDC sea
 Directory:
 * [CERES SSF_1Deg Data Codes](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons#ceres-ssf_1deg-data-codes)
 * [NSIDC Ice Data Codes](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons#nsidc-ice-data-codes)
-  * [IceLib](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons/_edit#icelibpy)
-  * [Scripts](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons/_edit#scripts)
+  * [IceLib](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons#icelibpy)
+  * [Scripts](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons#scripts)
 * [CERES/Ice Comparisons](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons#comparison-codes)
 ## CERES SSF_1Deg Data Codes
 * gridCERESLib.py
