@@ -5,6 +5,7 @@ Directory:
 * [NSIDC Ice Data Codes](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons#nsidc-ice-data-codes)
   * [IceLib](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons/_edit#icelibpy)
   * [Scripts](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons/_edit#scripts)
+* [CERES/Ice Comparisons](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons#comparison-codes)
 ## CERES SSF_1Deg Data Codes
 * gridCERESLib.py
   * Custom library code containing functions for analyzing CERES SSF_1Deg data.
