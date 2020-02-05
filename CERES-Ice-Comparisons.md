@@ -68,8 +68,18 @@ Directory:
 * comparelib.py
   * Module file that contains a function used to generate the scatter plot
   * Functions:
-    * correlation:
-    
+    * correlation
+      * SYNTAX: `corr = correlation(x,y)`
+        * x and y are arrays (of the same length)
+      * Calculate correlation between two arrays
+    * plot_fourscatter
+      * SYNTAX: `plot_fourscatter(ice_data,CERES_lw_dict,CERES_sw_dict,CERES_alb_dict,CERES_net_dict,inseason)`
+        * ice_data: ice data dictionary containing 1x1 degree gridded ice trends from the grid_data function
+        * CERES_lw_dict: CERES data dictionary containing LWF trends. This dictionary is outputted from calc_CERES_trend
+        * CERES_sw_dict: CERES data dictionary containing SWF trends. This dictionary is outputted from calc_CERES_trend
+        * CERES_alb_dict: CERES data dictionary containing albedo trends. This dictionary is outputted from calc_CERES_trend
+        * CERES_net_dict: CERES data dictionary containing net flux trends. This dictionary is outputted from calc_CERES_trend
+      * Generate the four-panel scatter plots of the ice trends and CERES trends
 * compare_ceres_ice.py
   * SYNTAX: `./compare_ceres_ice.py season`
     * season: 'spring','summer','autumn','winter','all'
