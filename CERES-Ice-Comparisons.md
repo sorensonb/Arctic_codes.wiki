@@ -1,5 +1,9 @@
 # CERES/NSIDC Comparisons
 These codes are for comparing the CERES SSF_1Deg gridded data with the NSIDC sea ice concentration data.
+Directory:
+* [CERES SSF_1Deg Data Codes](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons#ceres-ssf_1deg-data-codes)
+* [Scripts](https://github.com/sorensonb/Arctic_codes/wiki/OMI#omi-scripts)
+* [OMILib](https://github.com/sorensonb/Arctic_codes/wiki/OMI#OMILib.py)
 ## CERES SSF_1Deg Data Codes
 * gridCERESLib.py
   * Custom library code containing functions for analyzing CERES SSF_1Deg data.
