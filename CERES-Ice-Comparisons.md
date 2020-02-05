@@ -79,6 +79,7 @@ Directory:
         * CERES_sw_dict: CERES data dictionary containing SWF trends. This dictionary is outputted from calc_CERES_trend
         * CERES_alb_dict: CERES data dictionary containing albedo trends. This dictionary is outputted from calc_CERES_trend
         * CERES_net_dict: CERES data dictionary containing net flux trends. This dictionary is outputted from calc_CERES_trend
+        * inseason: string containing the season of the ice and CERES data ('spring','summer','autumn','winter')
       * Generate the four-panel scatter plots of the ice trends and CERES trends
 * compare_ceres_ice.py
   * SYNTAX: `./compare_ceres_ice.py season`
