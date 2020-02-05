@@ -51,7 +51,7 @@ Directory:
         * ice_data['data']: A 3D array containing all ice concentration data for all months between January 2001 and December 2018. The dimensions of the array are time, x, and y. 
         * ice_data['lat']: the latitudes of each raw ice concentration ob in the 'data' key.
         * ice_data['lon']: the longitudes of each raw ice concentration
-
+### Scripts
 * ice_trend.py
   * NOTE: **The functions in ice_trend were moved to IceLib.py**
   * Calculate trends in the ice concentration data.
