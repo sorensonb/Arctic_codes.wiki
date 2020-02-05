@@ -24,7 +24,7 @@ Directory:
   * A script that automates the functions in the gridCERESLib library. 
 
 ## NSIDC Ice Data Codes
-* IceLib.py
+### IceLib.py
   * Custom module file holding functions used to read and plot NSIDC ice concentration data.
   * Functions
     * plot_data
