@@ -63,6 +63,17 @@ Directory:
 * automate_Ice_download.py
   * A script that automatically downloads the NSIDC ice concentration data.
 
+## Comparison Codes
+### Scripts
+* comparelib.py
+  * Module file that contains a function used to generate the scatter plot
+  * Functions:
+    * correlation:
+    
+* compare_ceres_ice.py
+  * SYNTAX: `./compare_ceres_ice.py season`
+    * season: 'spring','summer','autumn','winter','all'
+  * Calculate trends in the CERES and NSIDC data and generate scatter plot comparison figures
 
 _________________________________________________________________
 Return [to top](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Ice-Comparisons#ceresnsidc-comparisons)
