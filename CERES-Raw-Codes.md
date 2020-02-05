@@ -42,7 +42,7 @@ Directory:
     * SYNTAX:
 `readCERES(start_date,end_date,lowest_lat,dtype='terra',threshold=False,lat_fix=True,albedo=False,clr=False)`
 _________________________________________________________________
-Return [to top](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes/_edit#ceres-ssf-data-codes)
+Return [to top](https://github.com/sorensonb/Arctic_codes/wiki/CERES-Raw-Codes/#ceres-ssf-data-codes)
 
 Return [Home](https://github.com/sorensonb/Arctic_codes/wiki)
 _________________________________________________________________
