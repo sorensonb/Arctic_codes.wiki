@@ -6,14 +6,20 @@ Directory:
 * [OMILib](https://github.com/sorensonb/Arctic_codes/wiki/OMI#omilibpy)
 ### OMI Data Processing Codes
 These codes are used for averaging the raw OMI files into gridded datasets.
+
+**NOTE**: These scripts are for averaging the binary OMI files into gridded datasets. After "The Crash of January 23, 2020", all the binary OMI files are lost, which means these scripts are obsolete. Unless another script is written to extract single variables from the OMI .he5 files, these scripts are unusable. 
+
 * run_Average_AerosolIndexCalculator
-  * Description
+  * Bash script that starts the processing of Average_AerosolIndexCalculator.pro.
+  * Main purpose is to call compile_Average_AerosolIndexCalculator.idl
 * compile_Average_AerosolIndexCalculator.idl
-  * Description
+  * Compiles Average_AerosolIndexCalculator.pro and start_Average_AerosolIndexCalculator.pro
+  * Runs the Run_AI function from 'start_Average_AerosolIndexCalculator.pro'
 * start_Average_AerosolIndexCalculator.pro
-  * Description
+  * A sort of IDL 'script' that runs Average_AerosolIndexCalculator
+  * Runs the function with a date (YYYYMM)
 * Average_AerosolIndexCalculator.pro
-  * Description
+  * Reads in all OMI binary data files for the year and month specified by YYYYMM. Averages the OMI data for that month into a 1x1 lat/lon degree grid and generates an output file.
 ### OMI Scripts
 * plot_OMI.py
   * Description.
